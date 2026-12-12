@@ -2,7 +2,7 @@
 
 核查于 **2026 年 12 月 13 日**。如果已经毕业，想随时报名，可以先看世宗学堂中文韩语入门课或联合国教科文组织的开放课程。想和老师、同学实时互动，可以按下面的日期选课。
 
-[近期可报名](#live) · [随时自学](#study) · [社交平台旧帖对应的官网](#original) · [有线下要求的项目](#travel) · [返回旅行清单](README.md)
+[近期可报名](#live) · [随时自学](#study) · [15 家机构的活动日历](#calendars) · [社交平台旧帖对应的官网](#original) · [有线下要求的项目](#travel) · [返回旅行清单](README.md)
 
 这里的“免费”指个人可以免付报名费和参加费完成所列线上环节。证书、学分和正式学籍分别看校方规定。短期体验课只涵盖单场活动。下文的北京时间均为 UTC+8。
 
@@ -41,6 +41,50 @@
 - **UNESCO Open Learning · 教师信息技术基础。** 学习如何用数字工具安排课堂、管理教学记录和评估学习成果。免费、无先修要求，与上一个项目共用学习账号。首次注册需通过邮件里的链接激活。[账号和选课说明](https://openlearning.unesco.org/faq) · [课程首页](https://openlearning.unesco.org/courses/course-v1%3AUNESCO%2BUNESCO-06%2B2021_01/about)
 
 - **韩国 K-MOOC · 高丽大学韩国史研究所。** 有英文授课的《韩国史中的外国人》《韩国娱乐史》，也有韩语授课的《韩国史入门》。平台注册后选课，各门课的学习期和结业标准看课程详情。[平台免费学习说明](https://www.kmooc.kr/board_detail/board/notice/581) · [跨文化交流](https://www.kmooc.kr/view/course/detail/18486) · [娱乐与社会](https://www.kmooc.kr/view/course/detail/18497) · [韩国史入门](https://www.kmooc.kr/view/course/detail/18475)
+
+<a id="calendars"></a>
+
+## 去哪找下一场免费线上活动
+
+以下 15 家机构的入口核查于 **2026 年 12 月 13 日**。想先听一场公开课，可以从伦敦大学学院的午间讲座开始。想学做青年项目，可以直接看 Centre for Youth Voice。时间不合适，可以先看标有回放的系列。
+
+报名时再核对三项。参加方式选 **Online** 或 **Virtual**，确认自己符合当期身份和地区要求，最后看所选票种的总价是否为 **0**。官网日历可能保留往期活动，也可能同时列出收费课程和现场票。列入目录不保证还有名额、一定录取或发证。
+
+### 青年、女性与社会参与
+
+- **英国 Centre for Youth Voice · 青年参与。** 培训免费，偶有线下场次。在 Upcoming 里找标有 Online 的场次。想了解怎么评估一个青年项目，可以看 Evaluation Lab。想看往期案例，选 Recorded seminars。[培训日历与回放](https://centreforyouthvoice.org/training/)
+
+- **美国犹他州立大学 · 女性与领导力。** 讨论创业、职场与社会议题。打开具体活动，找同时标有 Online/Virtual、General Public 和 Free Admission 的讲座。部分场次从本地经验出发。[项目日历](https://www.usu.edu/uwlp/events/upcoming-events) · [女性创业线上场示例](https://huntsman.usu.edu/focusedfridays/calendar/?audience=2&id=105852)
+
+- **加拿大多伦多大学城市学院 · 城市与公共议题。** 在日历里找 Knowledge Café，主题包括交通公平和公共部门的算法应用。有现场、混合及纯线上三种形式，报名时单独核对远程席位和费用。[活动日历](https://schoolofcities.utoronto.ca/events/)
+
+- **英国研究图书馆联盟 RLUK · 社区与文化。** Inclusive Collections, Inclusive Libraries 系列免费线上开放，讨论社群如何参与馆藏研究与展示。想了解数字技术对图书馆的影响，还可查看 Digital Shift Forum 的后续安排。[社区与馆藏系列](https://www.rluk.ac.uk/icil/) · [数字转型论坛](https://www.rluk.ac.uk/dsf/)
+
+### 传播、创业与职业探索
+
+- **美国纽约公共图书馆 · 商业中心。** 在图书馆运营的活动页选 Upcoming，可找营销、沟通、创业和职业发展讲座。跳过标题带 In-Person 的场次，点进详情确认 Online event 和 Free。[商业中心报名日历（Eventbrite）](https://www.eventbrite.com/o/ny-public-library-thomas-yoseloff-business-center-11144694568)
+
+- **Fast Track Impact · 研究传播。** 免费直播每场约一小时，面向公众。适合想把研究讲给社区、媒体和政策制定者的人。选 Webinars 栏目的 View & register，其他付费培训另计。[免费直播日历](https://fasttrackimpact.com/webinars)
+
+- **西班牙 IE 大学 · 管理与创新。** 在 How 下面勾选 Online events，再按主题找大师课。这里也列有入学申请工作坊，点开简介可区分课程体验和招生指导。按单场确认票价。[大师课与工作坊](https://events.ie.edu/masterclasses-workshop)
+
+- **Founder Institute · 创业与融资。** 可切换地区，跨国活动找 Global，再确认 Online Event 和报名费用。公开讲座与创业加速器项目分别报名。[各地创业活动](https://fi.co/events)
+
+- **加拿大西蒙菲莎大学 · 继续教育。** 搜索 Public Relations 或 Plain Language，找标为 Online 的免费项目说明会。说明会介绍课程设置和申请要求，正式证书课程另计学费。[说明会日历](https://www.sfu.ca/continuing-studies/events/info-sessions.html)
+
+### 大学公开课、艺术与生活
+
+- **英国伦敦大学学院 UCL · 午间讲座。** 面向公众的免费线上系列，主题从国际事务到自然科学。页面上的午间指英国当地时间。错过直播可以看页面顶部的 YouTube 回放合集。[讲座日历与回放](https://www.ucl.ac.uk/events/lunch-hour-lectures)
+
+- **英国兰卡斯特大学管理学院 · 教授就职讲座。** 系列免费，向公众开放。选 Upcoming events 里的具体讲座，混合场需选择 Online attendance。页面也有往期录像。[系列讲座日历](https://www.lancaster.ac.uk/lums/speaker-series/inaugural-lectures/index.php)
+
+- **国际图像互操作框架联盟 IIIF · 数字文化遗产。** 适合对博物馆、图像档案和数字展览感兴趣的初学者。找 Online Meeting，2027 年这一期免费，其他会议分别查费用和地点。[会议日历](https://iiif.io/events/) · [2027 年线上会议](https://iiif.io/event/2027/online-meeting/)
+
+- **美国 Santa Fe Workshops · 摄影与创作。** Creativity Continues 系列免费向公众开放，常有摄影师与编辑对谈。选 Register for Event，站内其他摄影工作坊可能收费。[免费创作分享](https://santafeworkshops.com/creativity-continues/)
+
+- **美国阿普尔顿美术馆 · 绘画入门。** Art 101 的线上回放可免费随时观看，每节约两小时，附材料清单。需要自己准备画材。想参加下一次直播，可从页面进入工作坊排期另查价格。[艺术课回放与排期入口](https://www.appletonmuseum.org/online-resources/art-101-workshops/)
+
+- **美国北卡罗来纳州吉尔福德县推广中心 · 家庭园艺。** Grow With Us 系列免费。按主题选 Virtual Class Dates 一栏的日期，确认邮件会提供 Zoom 链接。另有午间短课 Lunch & Learn。[园艺课堂日历](https://guilford.ces.ncsu.edu/gardening-classes-in-guilford-county/)
 
 <a id="original"></a>
 
