@@ -38,7 +38,7 @@
 
 - **UNESCO Open Learning · 世界遗产与气候保护。** 通过遗产地了解气候变化，适合教育工作者、青少年和对文化遗产感兴趣的读者。免费开放，无先修要求。点 Enroll now 后登录学习平台。[课程首页](https://openlearning.unesco.org/courses/course-v1%3AUNESCO%2BCLT_002%2B2026_T1_ENG/about)
 
-- **UNESCO Open Learning · 教师信息技术基础。** 学习如何用数字工具安排课堂、管理教学记录和评估学习成果。免费、无先修要求，与上一个项目共用学习账号。[课程首页](https://openlearning.unesco.org/courses/course-v1%3AUNESCO%2BUNESCO-06%2B2021_01/about)
+- **UNESCO Open Learning · 教师信息技术基础。** 学习如何用数字工具安排课堂、管理教学记录和评估学习成果。免费、无先修要求，与上一个项目共用学习账号。首次注册需通过邮件里的链接激活。[账号和选课说明](https://openlearning.unesco.org/faq) · [课程首页](https://openlearning.unesco.org/courses/course-v1%3AUNESCO%2BUNESCO-06%2B2021_01/about)
 
 - **韩国 K-MOOC · 高丽大学韩国史研究所。** 有英文授课的《韩国史中的外国人》《韩国娱乐史》，也有韩语授课的《韩国史入门》。平台注册后选课，各门课的学习期和结业标准看课程详情。[平台免费学习说明](https://www.kmooc.kr/board_detail/board/notice/581) · [跨文化交流](https://www.kmooc.kr/view/course/detail/18486) · [娱乐与社会](https://www.kmooc.kr/view/course/detail/18497) · [韩国史入门](https://www.kmooc.kr/view/course/detail/18475)
 
@@ -46,7 +46,9 @@
 
 ## 在社交平台看到这些标题，去哪里查下一期
 
-本次查看了[能上edu_Official 的公开主页](https://www.xiaohongshu.com/user/profile/608e47b900000000010003b3)展示的 272 条标题，逐条打开标题明确含“线上”或“远程”的 10 篇笔记。汉阳大学的四篇冬夏校笔记归入同一项目，共对应以下七个来源。标题没写授课形式的笔记可能还有线上选项。
+在[能上edu_Official 的公开主页](https://www.xiaohongshu.com/user/profile/608e47b900000000010003b3)展示的 272 条标题里，217 条写了“免费”“0费用”或“0学费”。其中有些只免学费，有些还提供差旅资助。按标题关键词看，49 条涉及冬校、夏校或夏令营，33 条涉及论坛、会议、峰会或研讨会，31 条涉及暑研、科研或访问学者。同一篇可以计入多个主题。
+
+本次逐条打开了标题明确含“线上”或“远程”的 10 篇笔记。汉阳大学的四篇冬夏校笔记归入同一项目，共对应以下七个来源。标题没写授课形式的笔记可能还有线上选项。
 
 1. **庆熙大学 Global Virtual School。** 2026 年冬季班免费，每人限一门课，12 月 4 日已截止，12 月 22 日至次年 1 月 13 日上课。申请时必须在韩国以外高校读本科或研究生，提交有姓名、生日和签发信息的英文在读证明。[校方申请页](https://oia.khu.ac.kr/oiak_kor/user/contents/view.do?menuNo=5800099)
 
